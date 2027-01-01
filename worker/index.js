@@ -419,7 +419,7 @@ export default {
       try {
         return await routeApi(request, url, env);
       } catch (err) {
-        console.error(err);
+        console.error("API error: " + err.message, err);
         return error(500, "Internal error");
       }
     }

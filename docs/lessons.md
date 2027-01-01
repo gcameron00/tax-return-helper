@@ -36,7 +36,7 @@ console.error.**
 - **How:** Write ``console.error(`label: ${err.message}`, err)``, or log an
   object with message and stack fields.
 - **Check:** Cause a known error, then find its reason in Workers Logs.
-- **In this repo:** not done yet: `worker/index.js` passes only the error.
+- **In this repo:** the `catch` in `worker/index.js` does it.
 
 ## logging-from-day-one (logging)
 
